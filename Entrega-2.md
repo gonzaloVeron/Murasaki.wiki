@@ -1,4 +1,3 @@
-# Entrega 2
 ## Casos de uso
 ![](https://firebasestorage.googleapis.com/v0/b/ap-portfolio-gv.appspot.com/o/casosDeUsoEntrega2.jpg?alt=media&token=b5777721-3ac3-45c5-9dea-388eec9217af)
 ### [Modificado] Ver detalle de un estudiante
